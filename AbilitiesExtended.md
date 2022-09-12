@@ -19,7 +19,7 @@ Example of my apparel-mounted rocket launcher ability:
     </verbProperties>
     <comps>
 	<li Class="CompProperties_EffectWithDest">
-	    <compClass>AbilitiesExtended.CompAbilityEffect_Shoot</compClass>
+	    <compClass>AbilitiesExtended.CompAbilityEffect_Shoot</compClass> <!-- For shooting abilities -->
 	    <psychic>false</psychic>
 	    <goodwillImpact>0</goodwillImpact>
 	    <screenShakeIntensity>0</screenShakeIntensity>
@@ -57,7 +57,7 @@ Bonus: Example of my apparel-mounted grappling hook ability:
     <cooldown>50</cooldown>
     ...
     <verbProperties Class="AbilitiesExtended.VerbProperties_EquipmentAbility">
-	<verbClass>AbilitiesExtended.Verb_UseEquipment</verbClass>
+	<verbClass>AbilitiesExtended.Verb_UseEquipment</verbClass> <!-- For any other abilities -->
 	<hasStandardCommand>true</hasStandardCommand>
 	<warmupTime>0.1</warmupTime>
 	<range>8.9</range>
