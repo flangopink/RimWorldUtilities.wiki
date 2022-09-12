@@ -4,7 +4,7 @@ This allows for abilities to be tied to apparel/equipment and makes casting shoo
 
 ```diff
 ! Note 1: As of writing this page, psycast abilities don't work.
-- Note 2: CompProperties_AbilityItem only works with NON-PSYCAST EquipmentAbilityDef items.
+- Note 2: CompProperties_AbilityItem only works with non-psycast EquipmentAbilityDef items.
 ```
 
 Comp for granting an ability when equipping the apparel/weapon:
