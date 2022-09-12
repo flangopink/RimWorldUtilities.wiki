@@ -6,6 +6,7 @@ This allows for apparel and weapons to be available for equipping only if specif
 **Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
 ***
 
+### `ApparelRestrictionDefExtension`
 Settings:
 * `<Any>`:
 * * True - Allow item if any of the requirements are met
