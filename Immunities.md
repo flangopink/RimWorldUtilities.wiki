@@ -1,7 +1,5 @@
 ## DamageDef and HediffDef immunities
 
-![vgy.me](https://i.vgy.me/OAdhxN.gif)
-
 Two comps adding immunities to pawns, with an option to toggle text motes:
 ```xml
 <comps>
@@ -25,3 +23,5 @@ Two comps adding immunities to pawns, with an option to toggle text motes:
   </li>
 </comps>
 ```
+Preview:
+![vgy.me](https://i.vgy.me/OAdhxN.gif)
