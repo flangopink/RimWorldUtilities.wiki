@@ -2,6 +2,20 @@
 An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
 This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
 
+Comp for granting an ability when equipping the apparel/weapon:
+```xml
+<!-- YourApparel.xml -->
+<comps>
+  <li Class="AbilitiesExtended.CompProperties_AbilityItem">
+    <Abilities>
+      <li>XCOM_Ability_Rocket</li>
+    </Abilities>
+  </li> 
+</comps>
+```
+
+***
+
 Example of my apparel-mounted rocket launcher ability:
 ```xml
 <!-- YourAbilities.xml -->
@@ -28,19 +42,6 @@ Example of my apparel-mounted rocket launcher ability:
     </comps>
 </AbilitiesExtended.EquipmentAbilityDef>
 ```
-
-And the comp for granting the ability when equipping the apparel/weapon:
-```xml
-<!-- YourApparel.xml -->
-<comps>
-  <li Class="AbilitiesExtended.CompProperties_AbilityItem">
-    <Abilities>
-      <li>XCOM_Ability_Rocket</li>
-    </Abilities>
-  </li> 
-</comps>
-```
-
 
 ***
 
