@@ -1,0 +1,78 @@
+# AbilitiesExtended
+An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
+This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
+
+Example of my apparel-mounted rocket launcher ability:
+```xml
+<AbilitiesExtended.EquipmentAbilityDef Name="GauntletAbilityBase" Abstract="true">
+    <defName>XCOM_Ability_Rocket</defName>
+    <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+    ...
+    <abilityClass>AbilitiesExtended.EquipmentAbility</abilityClass>
+    <cooldown>80</cooldown>
+    ...
+    <verbProperties Class="AbilitiesExtended.VerbProperties_EquipmentAbility">
+        <verbClass>AbilitiesExtended.Verb_ShootEquipment</verbClass>
+        <!-- regular gun properties here -->
+    </verbProperties>
+    <comps>
+	<li Class="CompProperties_EffectWithDest">
+	    <compClass>AbilitiesExtended.CompAbilityEffect_Shoot</compClass>
+	    <psychic>false</psychic>
+	    <goodwillImpact>0</goodwillImpact>
+	    <screenShakeIntensity>0</screenShakeIntensity>
+	    <clamorRadius>0</clamorRadius>
+	 </li>
+    </comps>
+</AbilitiesExtended.EquipmentAbilityDef>
+```
+
+And the comp for granting the ability when equipping the apparel/weapon:
+```xml
+<comps>
+  <li Class="AbilitiesExtended.CompProperties_AbilityItem">
+    <Abilities>
+      <li>XCOM_Ability_Rocket</li>
+    </Abilities>
+  </li> 
+</comps>
+```
+
+
+***
+
+Bonus: Example of my apparel-mounted grappling hook ability:
+```xml
+<AbilitiesExtended.EquipmentAbilityDef>
+    <defName>XCOM_Ability_Grapple</defName>
+    <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+    <warmupStartSound>Dash_Whoosh</warmupStartSound>
+    ...
+    <abilityClass>AbilitiesExtended.EquipmentAbility</abilityClass>
+    <cooldown>50</cooldown>
+    ...
+    <verbProperties Class="AbilitiesExtended.VerbProperties_EquipmentAbility">
+	<verbClass>AbilitiesExtended.Verb_UseEquipment</verbClass>
+	<hasStandardCommand>true</hasStandardCommand>
+	<warmupTime>0.1</warmupTime>
+	<range>8.9</range>
+        <requireLineOfSight>true</requireLineOfSight>
+	<targetParams>
+	    <canTargetPawns>true</canTargetPawns>
+	    <canTargetLocations>true</canTargetLocations>
+	</targetParams>
+    </verbProperties>
+    <comps>
+	<li Class="AbilitiesExtended.CompProperties_AbilityDash">
+	    <compClass>AbilitiesExtended.CompAbilityEffect_Dash</compClass>
+	    <psychic>false</psychic>
+	    <goodwillImpact>0</goodwillImpact>
+	    <screenShakeIntensity>0</screenShakeIntensity>
+	    <clamorRadius>0</clamorRadius>
+	    <rope>true</rope>
+        </li>
+    </comps>
+</AbilitiesExtended.EquipmentAbilityDef>
+```
