@@ -4,6 +4,7 @@ This allows for abilities to be tied to apparel/equipment and makes casting shoo
 
 Example of my apparel-mounted rocket launcher ability:
 ```xml
+<!-- YourAbilities.xml -->
 <AbilitiesExtended.EquipmentAbilityDef Name="GauntletAbilityBase" Abstract="true">
     <defName>XCOM_Ability_Rocket</defName>
     <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
@@ -30,6 +31,7 @@ Example of my apparel-mounted rocket launcher ability:
 
 And the comp for granting the ability when equipping the apparel/weapon:
 ```xml
+<!-- YourApparel.xml -->
 <comps>
   <li Class="AbilitiesExtended.CompProperties_AbilityItem">
     <Abilities>
@@ -44,6 +46,7 @@ And the comp for granting the ability when equipping the apparel/weapon:
 
 Bonus: Example of my apparel-mounted grappling hook ability:
 ```xml
+<!-- YourAbilities.xml -->
 <AbilitiesExtended.EquipmentAbilityDef>
     <defName>XCOM_Ability_Grapple</defName>
     <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
