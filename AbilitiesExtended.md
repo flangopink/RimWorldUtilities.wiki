@@ -2,13 +2,18 @@
 An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
 This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
 
+```diff
+! Note 1: As of writing this page, psycast abilities don't work.
+- Note 2: CompProperties_AbilityItem only works with NON-PSYCAST EquipmentAbilityDef items.
+```
+
 Comp for granting an ability when equipping the apparel/weapon:
 ```xml
 <!-- YourApparel.xml -->
 <comps>
   <li Class="AbilitiesExtended.CompProperties_AbilityItem">
     <Abilities>
-      <li>XCOM_Ability_Rocket</li>
+      <li>XCOM_Ability_Rocket</li> <!-- Make sure the ability is of EquipmentAbilityDef -->
     </Abilities>
   </li> 
 </comps>
