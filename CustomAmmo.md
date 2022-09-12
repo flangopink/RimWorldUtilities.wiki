@@ -1,6 +1,10 @@
 ## Bullets with random effects
 Adds comps and classes of bullets with customizable chances of effects happening.
 
+***
+**Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
+***
+
 ### `Projectile_RandomHediffBullet` - Hediff with chance
 ```xml
 <ThingDef Class="CustomAmmo.ThingDef_RandomHediffBullet" ParentName="BaseBullet">
