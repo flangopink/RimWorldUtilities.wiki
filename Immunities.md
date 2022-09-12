@@ -1,6 +1,6 @@
 ## DamageDef and HediffDef immunities
 
-Two comps adding immunities to pawns, with an option to toggle text motes:
+Comps adding damage/hediff immunities to pawns, with an option to toggle text motes:
 ```xml
 <comps>
   <li Class="Immunities.CompProperties_DamageImmunities">
