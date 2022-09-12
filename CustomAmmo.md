@@ -1,5 +1,5 @@
-## Bullets with random effects
-Adds comps and classes of bullets with customizable chances of effects happening.
+## Bullets with random effects & Explosion patterns
+Adds comps and classes of bullets with customizable chances of effects happening and projectiles with explosion patterns.
 
 ***
 **Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
