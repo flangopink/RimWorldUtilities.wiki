@@ -24,4 +24,5 @@ Two comps adding immunities to pawns, with an option to toggle text motes:
 </comps>
 ```
 Preview:
+
 ![vgy.me](https://i.vgy.me/OAdhxN.gif)
