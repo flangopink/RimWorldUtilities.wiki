@@ -1,4 +1,4 @@
-# Equipment with abilities
+## Equipment with abilities
 
 An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
 This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
@@ -7,7 +7,7 @@ This allows for abilities to be tied to apparel/equipment and makes casting shoo
 **Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
 ***
 
-## CompProperties_AbilityItem
+### `CompProperties_AbilityItem`
 
 Comp for granting an ability when equipping the apparel/weapon:
 ```xml
