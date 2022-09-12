@@ -1,4 +1,4 @@
-## Equipment with abilities
+# Equipment with abilities
 
 An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
 This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
