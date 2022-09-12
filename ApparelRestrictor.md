@@ -2,6 +2,10 @@
 An updated version of [Ogliss's ApparelRestrictor](https://github.com/Ogliss/OgsTools/wiki/ApparelRestrictor).
 This allows for apparel and weapons to be available for equipping only if specific requirements are met.
 
+***
+**Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
+***
+
 Settings:
 * `<Any>`:
 * * True - Allow item if any of the requirements are met
