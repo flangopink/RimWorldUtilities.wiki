@@ -14,7 +14,7 @@ Example of my apparel-mounted rocket launcher ability:
     <cooldown>80</cooldown>
     ...
     <verbProperties Class="AbilitiesExtended.VerbProperties_EquipmentAbility">
-        <verbClass>AbilitiesExtended.Verb_ShootEquipment</verbClass>
+        <verbClass>AbilitiesExtended.Verb_ShootEquipment</verbClass> <!-- For shooting abilities -->
         <!-- regular gun properties here -->
     </verbProperties>
     <comps>
