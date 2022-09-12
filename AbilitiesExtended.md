@@ -1,11 +1,13 @@
 ## Equipment with abilities
+
 An updated version of [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
 This allows for abilities to be tied to apparel/equipment and makes casting shooting verbs possible.
 
-```diff
-! Note 1: As of writing this page, psycast abilities don't work.
-- Note 2: CompProperties_AbilityItem only works with non-psycast EquipmentAbilityDef items.
-```
+***
+**Dependencies: [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077)**
+***
+
+## CompProperties_AbilityItem
 
 Comp for granting an ability when equipping the apparel/weapon:
 ```xml
@@ -13,15 +15,19 @@ Comp for granting an ability when equipping the apparel/weapon:
 <comps>
   <li Class="AbilitiesExtended.CompProperties_AbilityItem">
     <Abilities>
-      <li>XCOM_Ability_Rocket</li> <!-- Make sure the ability is of EquipmentAbilityDef -->
+      <li>XCOM_Ability_Rocket</li> <!-- Make sure abilities are of type EquipmentAbilityDef -->
+      <li>XCOM_Ability_Grapple</li>
     </Abilities>
   </li> 
 </comps>
 ```
 
+```diff
+! Note: As of writing this page, CompProperties_AbilityItem only works with non-psycast EquipmentAbilityDef items.
+```
 ***
-
-Example of my apparel-mounted rocket launcher ability:
+### Examples
+Apparel-mounted rocket launcher ability:
 ```xml
 <!-- YourAbilities.xml -->
 <AbilitiesExtended.EquipmentAbilityDef Name="GauntletAbilityBase" Abstract="true">
@@ -50,7 +56,7 @@ Example of my apparel-mounted rocket launcher ability:
 
 ***
 
-Bonus: Example of my apparel-mounted grappling hook ability:
+Apparel-mounted grappling hook ability:
 ```xml
 <!-- YourAbilities.xml -->
 <AbilitiesExtended.EquipmentAbilityDef>
