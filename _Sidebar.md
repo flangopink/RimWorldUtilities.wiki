@@ -14,6 +14,7 @@
 # Equipment
 
 * [ApparelRestrictor](../wiki/ApparelRestrictor)
+* [BeamWeapons](../wiki/BeamWeapons)
 * [CustomAmmo](../wiki/CustomAmmo)
 * [WeaponSwitchRestricted](../wiki/WeaponSwitchRestricted)
 
