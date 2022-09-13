@@ -3,6 +3,13 @@
 # Abilities
 
 * [AbilitiesExtended](../wiki/AbilitiesExtended)
+* [TransformCreature](../wiki/TransformCreature)
+
+# Buildings
+
+* [FlickableTextureBuilding](../wiki/FlickableTextureBuilding)
+* [PsychicHediffAutobongThing](../wiki/PsychicHediffAutobongThing)
+* [VEFHoppersDehardcoded](../wiki/VEFHoppersDehardcoded)
 
 # Equipment
 
