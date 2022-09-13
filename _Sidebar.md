@@ -17,6 +17,14 @@
 * [CustomAmmo](../wiki/CustomAmmo)
 * [WeaponSwitchRestricted](../wiki/WeaponSwitchRestricted)
 
+# Hediffs
+
+* [HediffsExtended](../wiki/HediffsExtended)
+
 # Pawn behaviors
 
 * [Immunities](../wiki/Immunities)
+
+# Stats
+
+* [VerbCooldownFactor](../wiki/VerbCooldownFactor)
