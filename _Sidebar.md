@@ -4,7 +4,7 @@
 
 * [AbilitiesExtended](../wiki/AbilitiesExtended)
 
-# Equipment & Abilities
+# Equipment
 
 * [ApparelRestrictor](../wiki/ApparelRestrictor)
 * [CustomAmmo](../wiki/CustomAmmo)
