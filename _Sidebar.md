@@ -1,5 +1,5 @@
 # [Home](../wiki)
-* * [Source](../Source)
+* [Source](../Source)
 # Abilities
 
 * [AbilitiesExtended](../wiki/AbilitiesExtended)
